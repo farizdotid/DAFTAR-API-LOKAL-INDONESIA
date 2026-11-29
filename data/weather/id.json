@@ -44,6 +44,28 @@
       },
       "description": "REST API informasi gempa terkini dan cuaca kota besar di 35 provinsi dalam 3 harian, sumber data BMKG.",
       "authentication": false
+    },
+    {
+      "apiName": "Quakemon API Cuaca",
+      "status": true,
+      "documentationUrl": "https://gempa.ndav.my.id/?tab=api&doc=cuaca",
+      "developer": {
+        "name": "ndav",
+        "profileUrl": "https://ndav.my.id/"
+      },
+      "description": "REST API prakiraan cuaca real-time, per jam, 5 hari, pencarian kota Indonesia, dan peringatan cuaca ekstrem (sumber data Open-Meteo).",
+      "authentication": false
+    },
+    {
+      "apiName": "Quakemon API Gempa",
+      "status": true,
+      "documentationUrl": "https://gempa.ndav.my.id/?tab=api&doc=gempa",
+      "developer": {
+        "name": "ndav",
+        "profileUrl": "https://ndav.my.id/"
+      },
+      "description": "REST API data gempa bumi BMKG TEWS (terbaru, M≥5.0, dirasakan), artikel blog gempa otomatis, dan peringatan dini gempa.",
+      "authentication": false
     }
   ]
 }
