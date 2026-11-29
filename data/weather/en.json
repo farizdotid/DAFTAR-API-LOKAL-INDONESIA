@@ -44,6 +44,28 @@
       },
       "description": "REST API for the latest earthquake and weather information in major cities in 35 provinces within 3 days. Data source: BMKG.",
       "authentication": false
+    },
+    {
+      "apiName": "Quakemon Earthquake API",
+      "status": true,
+      "documentationUrl": "https://gempa.ndav.my.id/?tab=api&doc=gempa",
+      "developer": {
+        "name": "ndav",
+        "profileUrl": "https://ndav.my.id/"
+      },
+      "description": "REST API for BMKG TEWS earthquake data (latest, M≥5.0, felt), automated earthquake news articles, and early earthquake alerts.",
+      "authentication": false
+    },
+    {
+      "apiName": "Quakemon Weather API",
+      "status": true,
+      "documentationUrl": "https://gempa.ndav.my.id/?tab=api&doc=cuaca",
+      "developer": {
+        "name": "ndav",
+        "profileUrl": "https://ndav.my.id/"
+      },
+      "description": "REST API for real-time, hourly, and 5-day weather forecasts, Indonesian city search, and extreme weather alerts (sourced from Open-Meteo).",
+      "authentication": false
     }
   ]
 }
