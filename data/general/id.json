@@ -14,7 +14,7 @@
     },
     {
       "apiName": "ResitaApi",
-      "status": true,
+      "status": false,
       "documentationUrl": "https://api.ferdev.my.id",
       "developer": {
         "name": "FeriPratama",

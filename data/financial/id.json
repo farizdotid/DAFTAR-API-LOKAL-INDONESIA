@@ -156,17 +156,6 @@
       "authentication": "API KEY"
     },
     {
-      "apiName": "MobilePulsa API",
-      "status": false,
-      "documentationUrl": "https://developer.mobilepulsa.net",
-      "developer": {
-        "name": "MobilePulsa Official",
-        "profileUrl": null
-      },
-      "description": "API Gateway resmi dari MobilePulsa untuk pembayaran pulsa, top up, PLN, voucher game, dll.",
-      "authentication": "API KEY"
-    },
-    {
       "apiName": "Neropass API",
       "status": true,
       "documentationUrl": "https://docs.neropass.com",
@@ -198,17 +187,6 @@
       },
       "description": "new Unofficial ovoid API Wrapper menggunakan NodeJS.",
       "authentication": "OTP"
-    },
-    {
-      "apiName": "OY! Indonesia",
-      "status": false,
-      "documentationUrl": "https://api-docs.oyindonesia.com/#introduction",
-      "developer": {
-        "name": "OY! Indonesia",
-        "profileUrl": null
-      },
-      "description": "API Gateway resmi dari OY! Indonesia untuk mengintegrasikan aplikasi Anda dengan gateway pembayaran OY! Indonesia.",
-      "authentication": "API KEY"
     },
     {
       "apiName": "Paypal",

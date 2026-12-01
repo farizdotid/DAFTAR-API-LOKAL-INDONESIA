@@ -25,7 +25,7 @@
     },
     {
       "apiName": "Matahari Mall API for Seller",
-      "status": true,
+      "status": false,
       "documentationUrl": "http://docs.apiforseller.apiary.io",
       "developer": {
         "name": "Matahari Mall Dev",

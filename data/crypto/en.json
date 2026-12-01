@@ -35,17 +35,6 @@
       "authentication": "API KEY"
     },
     {
-      "apiName": "Rekeningku",
-      "status": false,
-      "documentationUrl": "https://api.rekeningku.com/#introduction",
-      "developer": {
-        "name": "rekeningku",
-        "profileUrl": null
-      },
-      "description": "You can use our API to access Rekeningku API endpoints, which can obtain information such as Orders, Markets, etc.",
-      "authentication": false
-    },
-    {
       "apiName": "TokoCrypto",
       "status": true,
       "documentationUrl": "https://www.tokocrypto.com/apidocs/#api-document-description",
