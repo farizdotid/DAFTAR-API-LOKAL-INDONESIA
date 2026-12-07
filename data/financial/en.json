@@ -145,6 +145,17 @@
       "authentication": "OAUTH / API KEY"
     },
     {
+      "apiName": "Kurs Pajak & Kurs Bank Indonesia",
+      "status": true,
+      "documentationUrl": "https://github.com/AllRates-Today/kurspajak-exchange-rate",
+      "developer": {
+        "name": "AllRatesToday",
+        "profileUrl": "https://github.com/AllRates-Today"
+      },
+      "description": "The official weekly Kurs Pajak from the Ministry of Finance and Bank Indonesia's daily transaction rates against IDR as JSON, with the date each table applies. History is on paid plans.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "Midtrans",
       "status": true,
       "documentationUrl": "https://docs.midtrans.com",
