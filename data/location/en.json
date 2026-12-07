@@ -154,6 +154,28 @@
       },
       "description": "Search for coordinates of a place as an alternative to Google Places API.",
       "authentication": "API KEY"
+    },
+    {
+      "apiName": "Wilayah ID",
+      "status": true,
+      "documentationUrl": "https://github.com/dhanyyudi/wilayah-id",
+      "developer": {
+        "name": "dhanyyudi",
+        "profileUrl": "https://github.com/dhanyyudi"
+      },
+      "description": "Free REST API & spatial data for Indonesian administrative boundaries (BIG & Kemendagri), postal codes, and Dukcapil population demographics with OGC API and Vector Tiles support.",
+      "authentication": false
+    },
+    {
+      "apiName": "Wilayah Indonesia API",
+      "status": true,
+      "documentationUrl": "https://github.com/edopandoyo/wilayah-indonesia-api",
+      "developer": {
+        "name": "edopandoyo",
+        "profileUrl": "https://github.com/edopandoyo"
+      },
+      "description": "Open REST API & geospatial boundaries (GeoJSON) for Indonesian administrative regions from provinces to villages, postal codes, and regional emblems.",
+      "authentication": false
     }
   ]
 }

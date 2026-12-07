@@ -154,6 +154,28 @@
       },
       "description": "Mencari titik koordinat dari suatu tempat sebagai alternative dari google places API.",
       "authentication": "API KEY"
+    },
+    {
+      "apiName": "Wilayah ID",
+      "status": true,
+      "documentationUrl": "https://github.com/dhanyyudi/wilayah-id",
+      "developer": {
+        "name": "dhanyyudi",
+        "profileUrl": "https://github.com/dhanyyudi"
+      },
+      "description": "REST API & data spasial batas wilayah administrasi Indonesia (BIG & Kemendagri), kode pos, serta demografi penduduk Dukcapil dengan dukungan OGC API dan Vector Tiles.",
+      "authentication": false
+    },
+    {
+      "apiName": "Wilayah Indonesia API",
+      "status": true,
+      "documentationUrl": "https://github.com/edopandoyo/wilayah-indonesia-api",
+      "developer": {
+        "name": "edopandoyo",
+        "profileUrl": "https://github.com/edopandoyo"
+      },
+      "description": "Open REST API & data geospasial boundaries (GeoJSON) wilayah administrasi Indonesia dari provinsi hingga desa/kelurahan, kode pos, dan logo daerah.",
+      "authentication": false
     }
   ]
 }
