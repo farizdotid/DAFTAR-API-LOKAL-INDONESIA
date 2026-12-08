@@ -46,6 +46,17 @@
       "authentication": false
     },
     {
+      "apiName": "EQuran.id",
+      "status": true,
+      "documentationUrl": "https://equran.id/apidev",
+      "developer": {
+        "name": "EQuran.id",
+        "profileUrl": null
+      },
+      "description": "API Al-Quran Bahasa Indonesia dengan terjemahan, tafsir, murottal, doa harian, dan jadwal shalat Bimas Islam Kemenag.",
+      "authentication": false
+    },
+    {
       "apiName": "Hadith API",
       "status": true,
       "documentationUrl": "https://github.com/kyyril/hadith-api",

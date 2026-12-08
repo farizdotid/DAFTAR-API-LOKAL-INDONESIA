@@ -46,6 +46,17 @@
       "authentication": false
     },
     {
+      "apiName": "EQuran.id",
+      "status": true,
+      "documentationUrl": "https://equran.id/apidev",
+      "developer": {
+        "name": "EQuran.id",
+        "profileUrl": null
+      },
+      "description": "Indonesian Al-Quran API with translation, tafsir, murottal, daily prayers, and Bimas Islam Kemenag prayer schedules.",
+      "authentication": false
+    },
+    {
       "apiName": "Hadith API",
       "status": true,
       "documentationUrl": "https://github.com/kyyril/hadith-api",
