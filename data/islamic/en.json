@@ -57,6 +57,17 @@
       "authentication": false
     },
     {
+      "apiName": "Global Quran",
+      "status": true,
+      "documentationUrl": "https://docs.globalquran.com",
+      "developer": {
+        "name": "Global Quran",
+        "profileUrl": "https://globalquran.com"
+      },
+      "description": "The Quran in Arabic with about 95 translations in 41 languages (Indonesian included), tafsir, transliteration and recitation audio, by ayah, surah, juz or page. Free with an API key.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "Hadith API",
       "status": true,
       "documentationUrl": "https://github.com/kyyril/hadith-api",
@@ -88,6 +99,17 @@
       },
       "description": "Prayer schedule based on city/district in Indonesia.",
       "authentication": false
+    },
+    {
+      "apiName": "MuslimSalat",
+      "status": true,
+      "documentationUrl": "https://muslimsalat.com/api",
+      "developer": {
+        "name": "MuslimSalat",
+        "profileUrl": "https://muslimsalat.com"
+      },
+      "description": "Daily to yearly prayer times for any city in the world (Indonesia included), Qibla direction, the Hijri date and Ramadan times, as JSON or JSONP. Free with an API key.",
+      "authentication": "API KEY"
     },
     {
       "apiName": "Prayer Times API",
