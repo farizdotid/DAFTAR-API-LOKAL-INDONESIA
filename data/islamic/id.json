@@ -57,6 +57,17 @@
       "authentication": false
     },
     {
+      "apiName": "Global Quran",
+      "status": true,
+      "documentationUrl": "https://docs.globalquran.com",
+      "developer": {
+        "name": "Global Quran",
+        "profileUrl": "https://globalquran.com"
+      },
+      "description": "Teks Al-Qur'an bahasa Arab dengan sekitar 95 terjemahan dalam 41 bahasa (termasuk bahasa Indonesia), tafsir, transliterasi, dan audio murattal per ayat, surah, juz, atau halaman. Gratis dengan API key.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "Hadith API",
       "status": true,
       "documentationUrl": "https://github.com/kyyril/hadith-api",
@@ -88,6 +99,17 @@
       },
       "description": "Jadwal sholat berdasarkan kota/kabupaten di Indonesia.",
       "authentication": false
+    },
+    {
+      "apiName": "MuslimSalat",
+      "status": true,
+      "documentationUrl": "https://muslimsalat.com/api",
+      "developer": {
+        "name": "MuslimSalat",
+        "profileUrl": "https://muslimsalat.com"
+      },
+      "description": "Jadwal sholat harian hingga tahunan untuk kota mana pun di dunia (termasuk Indonesia), arah kiblat, tanggal Hijriah, dan jadwal Ramadan, dalam JSON atau JSONP. Gratis dengan API key.",
+      "authentication": "API KEY"
     },
     {
       "apiName": "Puasa Sunnah API",
