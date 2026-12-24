@@ -196,7 +196,7 @@
         "name": "SportScore",
         "profileUrl": "https://sportscore.id/"
       },
-      "description": "Live scores, fixtures, standings, top scorers & player stats for football (Indonesian Liga 1, EPL, La Liga etc.), basketball, cricket & tennis. Free REST JSON, no API key, CORS-open.",
+      "description": "Live scores, fixtures, standings, top scorers & player stats for football (Indonesian Super League, EPL, La Liga etc.), basketball, cricket & tennis. Free REST JSON, no API key, CORS-open.",
       "authentication": false
     },
     {

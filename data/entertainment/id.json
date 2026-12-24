@@ -196,7 +196,7 @@
         "name": "SportScore",
         "profileUrl": "https://sportscore.id/"
       },
-      "description": "Skor langsung, jadwal, klasemen, top skor & statistik pemain sepak bola (Liga 1 Indonesia, EPL, La Liga dll.), basket, kriket & tenis. REST JSON gratis tanpa API key, CORS terbuka.",
+      "description": "Skor langsung, jadwal, klasemen, top skor & statistik pemain sepak bola (Super League Indonesia, EPL, La Liga dll.), basket, kriket & tenis. REST JSON gratis tanpa API key, CORS terbuka.",
       "authentication": false
     },
     {
