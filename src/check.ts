@@ -4,6 +4,8 @@ import { CategoryType } from './types'
 import { getFiles, isBlacklisted } from './utils'
 
 const crawled: string[] = []
+// URLs that returned 404 or could not be opened, listed at the end
+const unreachable = new Set<string>()
 const agent = new https.Agent({ rejectUnauthorized: false })
 
 for await (const file of await getFiles()) {
@@ -56,6 +58,15 @@ for await (const file of await getFiles()) {
 
       crawled.push(api.documentationUrl)
       console.log(`[  ${response.status}  ] => ${api.documentationUrl}`)
-    } catch (error: any) {}
+      if (response.status === 404) unreachable.add(`${api.documentationUrl} (404)`)
+    } catch (error: any) {
+      console.log(`[  ERR  ] => ${api.documentationUrl}`)
+      unreachable.add(`${api.documentationUrl} (${error.code ?? error.name})`)
+    }
   }
+}
+
+if (unreachable.size > 0) {
+  console.warn(`\nTidak bisa dibuka (${unreachable.size}), cek lagi sebelum kirim PR:`)
+  for (const line of unreachable) console.warn(`- ${line}`)
 }
