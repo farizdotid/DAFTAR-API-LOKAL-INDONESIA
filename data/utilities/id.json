@@ -79,6 +79,17 @@
       "authentication": "API KEY"
     },
     {
+      "apiName": "SuperToken AI API",
+      "status": true,
+      "documentationUrl": "https://std.ai.id",
+      "developer": {
+        "name": "Muhammad Dian",
+        "profileUrl": "https://yanstd.dev"
+      },
+      "description": "Marketplace API AI prabayar kompatibel OpenAI dan Anthropic (50+ model termasuk model gratis) untuk developer Indonesia.",
+      "authentication": true
+    },
+    {
       "apiName": "Translasi",
       "status": true,
       "documentationUrl": "https://github.com/azharimm/api-translate",
