@@ -244,6 +244,17 @@
       "authentication": "API KEY"
     },
     {
+      "apiName": "Warung24Jam Partner API",
+      "status": true,
+      "documentationUrl": "https://warung24jam.app/id/docs/api",
+      "developer": {
+        "name": "Warung24Jam",
+        "profileUrl": "https://warung24jam.app"
+      },
+      "description": "REST API untuk reseller produk digital: top up game, aplikasi premium, akun game, dan layanan media sosial. Tersedia katalog dan harga, cek nickname game, pembuatan order, cek status, serta webhook.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "Xendit API",
       "status": true,
       "documentationUrl": "https://developers.xendit.co",
