@@ -57,6 +57,17 @@
       "authentication": "API KEY"
     },
     {
+      "apiName": "BorderPay",
+      "status": true,
+      "documentationUrl": "https://borderpay.id/docs",
+      "developer": {
+        "name": "BorderPay",
+        "profileUrl": "https://borderpay.id"
+      },
+      "description": "REST API untuk menerima QRIS, Virtual Account, dan e-wallet serta mengirim payout, dengan mode test. Berjalan di atas mitra payment gateway berlisensi Bank Indonesia.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "CoinMarketCap",
       "status": true,
       "documentationUrl": "https://coinmarketcap.com/api",
