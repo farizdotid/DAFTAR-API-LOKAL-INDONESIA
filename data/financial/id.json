@@ -244,6 +244,17 @@
       "authentication": "API KEY"
     },
     {
+      "apiName": "TransPPOB",
+      "status": true,
+      "documentationUrl": "https://docs.transppob.asia",
+      "developer": {
+        "name": "Asiifdev",
+        "profileUrl": "https://github.com/asiifdev"
+      },
+      "description": "API PPOB untuk developer: pulsa, paket data, token PLN, e-wallet, game, dan tagihan. Ada Sandbox gratis, OpenAPI 3.1, serta SDK TypeScript, PHP, dan Python.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "Tripay",
       "status": true,
       "documentationUrl": "https://tripay.co.id/developer?tab=prolog",
