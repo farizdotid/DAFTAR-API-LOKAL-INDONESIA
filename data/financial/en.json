@@ -244,6 +244,17 @@
       "authentication": "API KEY"
     },
     {
+      "apiName": "TransPPOB",
+      "status": true,
+      "documentationUrl": "https://docs.transppob.asia",
+      "developer": {
+        "name": "Asiifdev",
+        "profileUrl": "https://github.com/asiifdev"
+      },
+      "description": "Indonesian digital products and bill payment (PPOB) API: airtime, data, PLN tokens, e-wallets, games and bills. Free sandbox, OpenAPI 3.1, and TypeScript, PHP and Python SDKs.",
+      "authentication": "API KEY"
+    },
+    {
       "apiName": "Tripay",
       "status": true,
       "documentationUrl": "https://tripay.co.id/developer?tab=prolog",
